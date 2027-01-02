@@ -1,0 +1,2 @@
+# build.cjs builds the offline HTML from template.html.
+/index.html linguist-generated=true
