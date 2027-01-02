@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="Arial,sans-serif" fill="#fbf7eb">
+<title>Before the Invite Goes Out • One webinar, two different times</title>
+<rect width="1280" height="640" fill="#102444"/>
+<g fill="none" stroke="#2c4371" stroke-width="1.7"><circle cx="999" cy="318" r="258"/><circle cx="999" cy="318" r="280"/><circle cx="999" cy="318" r="302"/><circle cx="999" cy="318" r="324"/><circle cx="999" cy="318" r="346"/><circle cx="999" cy="318" r="368"/><circle cx="999" cy="318" r="390"/><circle cx="999" cy="318" r="412"/></g>
+<g transform="translate(80 60) skewX(-27)" fill="#ff633f"><rect x="0" width="12" height="25"/><rect x="18" width="12" height="25"/><rect x="36" width="12" height="25"/></g>
+<text x="154" y="81" font-size="19" font-family="Menlo,monospace" font-weight="bold" letter-spacing="1.3">MAYDALABS   /   EN + TR</text>
+<text x="61" y="224" font-size="93" font-family="Georgia, serif" letter-spacing="-4">Before the</text>
+<text x="61" y="327" font-size="99" font-family="Georgia, serif" letter-spacing="-4">Invite Goes</text>
+<text x="61" y="433" font-size="112" font-family="Georgia, serif" letter-spacing="-4" font-style="italic" fill="#ff835f">Out</text>
+<path d="M66 477H602" stroke="#576783" stroke-width="2"/>
+<text x="66" y="532" font-size="30" >Both versions were approved.</text>
+<text x="66" y="574" font-size="30" >Then the client changed the time.</text>
+<g transform="translate(654 37) rotate(-5 290 310)">
+<path d="M21 247L263 58Q288 38 312 58L555 247V524H21Z" fill="#081435" opacity=".22" transform="translate(4 12)"/>
+<path d="M21 247L263 58Q288 38 312 58L555 247V524H21Z" fill="#3157b5"/>
+<path d="M36 250L277 72Q288 62 301 72L543 250V508H36Z" fill="#193b90"/>
+<g transform="translate(53 87) rotate(-6)">
+<rect x="-2" y="9" width="233" height="240" rx="14" fill="#071849" opacity=".22"/>
+<rect width="232" height="240" rx="13" fill="#fbf7eb"/>
+<path fill="#2451cd" d="M0 62V13Q0 0 13 0H219Q232 0 232 13V62Z"/>
+<rect fill="#102444" x="27" y="-12" width="13" height="28" rx="6"/><rect fill="#102444" x="192" y="-12" width="13" height="28" rx="6"/>
+<text x="19" y="44" font-size="21" font-family="Menlo,monospace" font-weight="bold" letter-spacing="1.3" fill="white">EN  /  10 FEB</text>
+<text x="13" y="139" font-size="68" font-family="Georgia, serif" letter-spacing="-4" fill="#102444">17:00</text>
+<path d="M16 160H216" stroke="#cbcbbf" stroke-dasharray="5 5" stroke-width="2"/>
+<text x="19" y="191" font-size="17" font-family="Menlo,monospace" font-weight="bold" letter-spacing="1.3" fill="#102444">ISTANBUL</text>
+</g>
+<g transform="translate(304 81) rotate(10)">
+<rect x="-2" y="9" width="233" height="240" rx="14" fill="#071849" opacity=".22"/>
+<rect width="232" height="240" rx="13" fill="#fbf7eb"/>
+<path fill="#d64329" d="M0 62V13Q0 0 13 0H219Q232 0 232 13V62Z"/>
+<rect fill="#102444" x="27" y="-12" width="13" height="28" rx="6"/><rect fill="#102444" x="192" y="-12" width="13" height="28" rx="6"/>
+<text x="19" y="44" font-size="21" font-family="Menlo,monospace" font-weight="bold" letter-spacing="1.3" fill="white">TR  /  10 ŞUB</text>
+<text x="13" y="139" font-size="68" font-family="Georgia, serif" letter-spacing="-4" fill="#102444">16:00</text>
+<path d="M16 160H216" stroke="#cbcbbf" stroke-dasharray="5 5" stroke-width="2"/>
+<text x="19" y="191" font-size="17" font-family="Menlo,monospace" font-weight="bold" letter-spacing="1.3" fill="#102444">İSTANBUL</text>
+</g>
+<path d="M21 247L289 389L555 247V508Q555 524 539 524H37Q21 524 21 508Z" fill="#d9e4ff"/>
+<path d="M21 247L289 389L21 508Z" fill="#cbd9fa"/>
+<path d="M21 512L254 349Q288 325 322 349L555 511V508Q555 524 539 524H37Q23 524 21 512Z" fill="#aabfe3"/>
+<path d="M21 512L254 357Q288 333 322 357L555 511V508Q555 524 539 524H37Q23 524 21 512Z" fill="#fbf7eb"/>
+<g transform="translate(56 500) skewX(-27)"><rect x="0" y="0" width="14" height="11" fill="#ff633f"/><rect x="26" y="0" width="14" height="11" fill="#2451cd"/><rect x="52" y="0" width="14" height="11" fill="#ff633f"/><rect x="78" y="0" width="14" height="11" fill="#2451cd"/><rect x="104" y="0" width="14" height="11" fill="#ff633f"/><rect x="130" y="0" width="14" height="11" fill="#2451cd"/><rect x="156" y="0" width="14" height="11" fill="#ff633f"/><rect x="182" y="0" width="14" height="11" fill="#2451cd"/><rect x="208" y="0" width="14" height="11" fill="#ff633f"/><rect x="234" y="0" width="14" height="11" fill="#2451cd"/><rect x="260" y="0" width="14" height="11" fill="#ff633f"/><rect x="286" y="0" width="14" height="11" fill="#2451cd"/><rect x="312" y="0" width="14" height="11" fill="#ff633f"/><rect x="338" y="0" width="14" height="11" fill="#2451cd"/><rect x="364" y="0" width="14" height="11" fill="#ff633f"/><rect x="390" y="0" width="14" height="11" fill="#2451cd"/><rect x="416" y="0" width="14" height="11" fill="#ff633f"/><rect x="442" y="0" width="14" height="11" fill="#2451cd"/></g>
+<g transform="translate(288 362) rotate(12)">
+<circle cx="2" cy="7" r="62" fill="#bdc6d4"/><circle cx="0" cy="0" r="63" fill="#ff633f"/><circle r="53" fill="none" stroke="#102444" stroke-width="3"/>
+<path d="M0 -35V0L23 12" stroke="#102444" stroke-linecap="round" stroke-width="8" fill="none"/>
+<path transform="rotate(0)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(30)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(60)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(90)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(120)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(150)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(180)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(210)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(240)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(270)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(300)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/><path transform="rotate(330)" d="M0 -48V-41" stroke="#102444" stroke-width="3"/>
+<circle cx="0" cy="0" r="7" fill="#102444"/></g></g></svg>

@@ -1,0 +1,20 @@
+Before the Invite Goes Out
+A silent, 60-second walkthrough of a fictional bilingual campaign.
+
+00:00  The brief
+A logistics software team plans a live webinar for 10 February 2027. An envelope holds two invitations. One says 17:00 in Istanbul, the other 16:00. How did that happen?
+
+00:08  The list
+Start with 2,400 imported rows. Merge 180 duplicates to get 2,220 contacts. If any row says no, the contact stays out. Exclude 70 opt-outs, then 50 people who already registered. That leaves 2,100 eligible contacts.
+
+00:18  The draft
+There is no evidence for “40% fewer returns”. Instead, explain how to split an order between two warehouses. Correct 15:00 to 16:00 in Istanbul for a 13:00 UTC event. Replace /old-session with /split-orders and add email attribution.
+
+00:28  Two reviews
+English and Turkish now agree on 16:00 in Istanbul. Both are reviewed separately. The client approves version 1.
+
+00:38  A late change
+The client moves the event to 14:00 UTC. English updates to 17:00 in Istanbul, but Turkish still says 16:00. Version 1 approval no longer applies. Hold the invitation.
+
+00:50  A new decision
+Correct the Turkish invitation to 17:00. Check both versions against 14:00 UTC. The client approves version 2 in the simulation. No email was sent.

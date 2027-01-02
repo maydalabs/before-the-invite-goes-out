@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<meta name="description" content="Check a fictional webinar campaign in English and Turkish. Can you catch a one-hour mismatch after approval?">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; media-src data:; base-uri 'none'; form-action 'none'">
+<meta property="og:title" content="Before the Invite Goes Out">
+<meta property="og:description" content="Both versions were approved. Then the client changed the time.">
+<meta property="og:image" content="https://maydalabs.github.io/before-the-invite-goes-out/artwork/before-the-invite-goes-out.png">
+<link rel="icon" href="data:,">
+<title>Before the Invite Goes Out · MaydaLabs</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a class="skip" href="#desk">Skip to the review</a>
+<main>
+  <header class="row">
+    <strong class="brand"><i aria-hidden="true"></i>Before the Invite Goes Out</strong>
+    <div class="row"><span class="eyebrow by">MaydaLabs &nbsp;/&nbsp; Campaign simulation</span>
+    <button id="brief" class="plain">Client brief ↗</button></div>
+  </header>
+  <section class="hero" aria-label="The scenario">
+    <div>
+      <h1>Both versions approved.<br><em>Then the time changed.</em></h1>
+      <p>Review a webinar invite in English and Turkish. Fix four issues, get client approval and handle a last-minute request.</p>
+      <a class="go" href="#desk">Start the review ↓</a><span class="safe">Fictional data · No email sent</span>
+    </div>
+    <button id="film" aria-label="Watch the 60-second walkthrough" aria-haspopup="dialog">
+      <span class="eyebrow">The short film</span>
+      <span class="play" aria-hidden="true">▶</span>
+      <span class="duration">Watch · 1:00</span>
+      <img src="@@ART@@" alt="">
+    </button>
+  </section>
+  <noscript>This offline exercise requires JavaScript for the review controls.</noscript>
+  <section id="desk" tabindex="-1" aria-label="Campaign review">
+    <div class="bar row">
+      <div class="row"><b id="version"></b><span id="flag" role="status"></span></div>
+      <div class="row"><span id="count"></span><span id="calendar"></span><button id="reset">Start over</button></div>
+    </div>
+    <div id="change" tabindex="-1" hidden></div>
+    <nav class="row jumps" aria-label="Review steps">
+      <a href="#checks">1 · Checks</a><a href="#en">2 · EN</a><a href="#tr">3 · TR</a><a href="#signoff">4 · Approval</a>
+    </nav>
+    <div class="workspace">
+      <section id="checks" tabindex="-1" aria-label="Release checklist">
+        <div class="row title"><h2>Release checklist</h2><span id="checks-done" class="eyebrow"></span></div>
+        <div id="items"></div>
+        <a class="next" id="next" href="#en" hidden>Review the English invitation ↓</a>
+      </section>
+      <div class="copies">
+        <div class="row title"><h2>Invitation proofs</h2><span id="reviews" class="eyebrow"></span></div>
+        <div class="letters">
+          <article id="en" tabindex="-1" aria-label="English invitation">
+            <div class="row letterhead"><strong>English</strong><span class="eyebrow" id="en-label"></span></div>
+            <div class="paper">
+              <span class="eyebrow">Subject</span>
+              <h3>One order, two warehouses. How do you split it?</h3>
+              <p>Hello,</p><p><span id="en-claim"></span></p>
+              <p class="when">Wednesday, 10 February · 20 minutes<br><b id="en-time"></b></p>
+              <span class="cta">Reserve my spot ↗</span>
+              <div class="address">Link preview<code id="en-link"></code></div>
+              <small>Email preferences · Unsubscribe</small>
+            </div>
+            <button id="en-review"></button>
+          </article>
+          <article id="tr" tabindex="-1" lang="tr" aria-label="Türkçe davet">
+            <div class="row letterhead"><strong>Türkçe</strong><span class="eyebrow" id="tr-label"></span></div>
+            <div class="paper">
+              <span class="eyebrow">Konu</span>
+              <h3>Tek sipariş, iki depo. Ürünleri nasıl paylaştırırsınız?</h3>
+              <p>Merhaba,</p><p><span id="tr-claim"></span></p>
+              <p class="when">10 Şubat Çarşamba · 20 dakika<br><b id="tr-time"></b></p>
+              <span class="cta">Canlı anlatıma kaydol ↗</span>
+              <div class="address">Bağlantı önizlemesi<code id="tr-link"></code></div>
+              <small>E-posta tercihleri · Abonelikten çık</small>
+            </div>
+            <button id="tr-review"></button>
+          </article>
+        </div>
+      </div>
+    </div>
+    <section id="signoff" tabindex="-1" class="row">
+      <div><div class="row left"><span class="eyebrow">Client approval</span>
+        <button id="note-language" class="plain"></button><span id="stamp" hidden></span></div>
+        <h2 id="decision"></h2><p id="note"></p></div>
+      <button id="approve" class="major" disabled>Simulate client approval</button>
+      <button id="later" class="major" hidden>Move webinar one hour later →</button>
+      <a class="go" href="#report" id="see-report" hidden>View sample results ↓</a>
+    </section>
+  </section>
+  <section id="report" tabindex="-1" hidden aria-label="Hypothetical results">
+    <span class="eyebrow">Hypothetical results · No campaign ran</span>
+    <h2>What happened after the click?</h2>
+    <div class="metrics" id="metrics" role="group" aria-label="Inspect the numbers"></div>
+    <p id="explanation" role="status"></p>
+    <div class="memo">
+      <div class="row"><div class="row left" role="group" aria-label="Client report language"><strong>Client report</strong>
+        <button id="report-en">EN</button><button id="report-tr">TR</button></div>
+        <button id="save" class="plain"></button></div>
+      <div id="text"></div>
+    </div>
+  </section>
+  <footer class="row"><span>Mehmet Emin Mayda · MaydaLabs</span><span>Independent simulation · Synthetic contacts · No CRM connection</span></footer>
+</main>
+<dialog id="briefing" aria-labelledby="brief-title">
+  <div class="row"><h2 id="brief-title">Client brief</h2><button class="close">Close ×</button></div>
+  <p>A fictional logistics software team wants to show how a store can split an order between two warehouses. Their AI draft needs a human review. The team has no study showing fewer returns.</p>
+  <h3>Webinar</h3><p id="schedule"></p>
+  <h3>Marketing operations</h3><p>Merge duplicate IDs, honor every opt-out and exclude prior registrations. The registration path is <code>/split-orders</code>. Include source, medium and campaign tags. All URLs here are inert examples.</p>
+  <h3>Account owner</h3><p>Review each language separately. The client approves one version of the campaign at a time. An edit clears both reviews and the approval.</p>
+</dialog>
+<dialog id="audit" aria-labelledby="audit-title">
+  <div class="row"><h2 id="audit-title">Who stays on the list?</h2><button class="close">Close ×</button></div>
+  <div id="waterfall"></div>
+  <h3>Inspect a fictional contact</h3>
+  <div class="examples" role="group" aria-label="Example contact">
+    <button data-id="41">Opt-out</button><button data-id="96">Registered</button><button data-id="163">Eligible</button>
+  </div>
+  <div id="example" aria-live="polite"></div>
+  <button id="apply" class="major">Apply audience rules</button>
+</dialog>
+<dialog id="cinema" aria-label="Watch the walkthrough">
+  <div class="row"><b>Walkthrough · 1:00 · Silent</b><button class="close">Close ×</button></div>
+  <video id="movie" controls playsinline preload="metadata" aria-label="Bilingual campaign review" src="data:video/mp4;base64,@@MOVIE@@"></video>
+  <nav class="chapters" aria-label="Film chapters">
+    <button data-time="0">00:00 Brief</button><button data-time="8">00:08 List</button><button data-time="18">00:18 Draft</button>
+    <button data-time="28">00:28 Reviews</button><button data-time="38">00:38 Change</button><button data-time="50">00:50 Approval</button>
+  </nav>
+  <details><summary>Read the transcript</summary><div>@@SCRIPT@@</div></details>
+</dialog>
+<script id="campaign-model">@@MODEL@@</script>
+<script>@@UI@@</script>
+</body>
+</html>
